@@ -272,13 +272,4 @@ print(res.triage.triage_lane, res.triage.payable_amount, res.policy_rag.clause_i
 
 ---
 
-## Adding Real Public Policy PDFs
 
-Drop any public Indian Motor or Health insurance wording PDFs (for example, HDFC ERGO policy wordings) into `data/policies/`, re-index ChromaDB, and run the live evaluation benchmark:
-
-```bash
-python scripts/ingest_policies.py
-python eval/run_eval.py
-```
-
-For full documentation, see [ClaimGuard_User_Manual.pdf](ClaimGuard_User_Manual.pdf).

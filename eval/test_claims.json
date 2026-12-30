@@ -1,0 +1,429 @@
+[
+  {
+    "test_id": "CG-01",
+    "category": "valid_motor_stp",
+    "expected_lane": "STRAIGHT_THROUGH_PROCESSING",
+    "expected_coverage": "COVERED",
+    "expected_payable": 16500.0,
+    "submission": {
+      "claim_id": "CG-01",
+      "policy_id": "MOT-1001",
+      "claimant_name": "Aarav Mehta",
+      "incident_date": "2026-12-20",
+      "policy_line": "MOTOR",
+      "claim_amount": 18500.0,
+      "submitted_docs": ["Garage Repair Estimate", "Driving License"],
+      "fnol_text": "On 2026-12-20 my insured car hit a concrete parking pillar causing front bumper damage. Claiming ₹18,500. Uploaded garage repair estimate and driving license."
+    }
+  },
+  {
+    "test_id": "CG-02",
+    "category": "valid_motor_windshield_stp",
+    "expected_lane": "STRAIGHT_THROUGH_PROCESSING",
+    "expected_coverage": "COVERED",
+    "expected_payable": 9000.0,
+    "submission": {
+      "claim_id": "CG-02",
+      "policy_id": "MOT-1002",
+      "claimant_name": "Sneha Nair",
+      "incident_date": "2026-12-21",
+      "policy_line": "MOTOR",
+      "claim_amount": 11000.0,
+      "submitted_docs": ["Garage Repair Estimate", "Driving License"],
+      "fnol_text": "Highway gravel cracked front windshield glass on 2026-12-21 under policy MOT-1002. Repair estimate of ₹11,000 and driving license attached."
+    }
+  },
+  {
+    "test_id": "CG-03",
+    "category": "valid_motor_ev_battery_stp",
+    "expected_lane": "STRAIGHT_THROUGH_PROCESSING",
+    "expected_coverage": "COVERED",
+    "expected_payable": 32000.0,
+    "submission": {
+      "claim_id": "CG-03",
+      "policy_id": "MOT-1003",
+      "claimant_name": "Kabir Verma",
+      "incident_date": "2026-12-19",
+      "policy_line": "MOTOR",
+      "claim_amount": 34500.0,
+      "submitted_docs": ["Garage Repair Estimate", "Driving License"],
+      "fnol_text": "Electrical surge during charging damaged EV traction battery pack and home charger on 2026-12-19 under MOT-1003 (EV_BATTERY_SHIELD active). Claim ₹34,500 with repair estimate and driving license."
+    }
+  },
+  {
+    "test_id": "CG-04",
+    "category": "valid_health_stp",
+    "expected_lane": "STRAIGHT_THROUGH_PROCESSING",
+    "expected_coverage": "COVERED",
+    "expected_payable": 36000.0,
+    "submission": {
+      "claim_id": "CG-04",
+      "policy_id": "HLT-2001",
+      "claimant_name": "Neha Sharma",
+      "incident_date": "2026-12-18",
+      "policy_line": "HEALTH",
+      "claim_amount": 38000.0,
+      "submitted_docs": ["Itemized Hospital Bill", "Discharge Summary"],
+      "fnol_text": "Emergency inpatient hospitalization for acute appendicitis surgery on 2026-12-18 under HLT-2001. Claim amount ₹38,000 with itemized hospital bill and discharge summary submitted."
+    }
+  },
+  {
+    "test_id": "CG-05",
+    "category": "health_30d_accident_waiver_stp",
+    "expected_lane": "STRAIGHT_THROUGH_PROCESSING",
+    "expected_coverage": "COVERED",
+    "expected_payable": 26000.0,
+    "submission": {
+      "claim_id": "CG-05",
+      "policy_id": "HLT-2002",
+      "claimant_name": "Rohan Iyer",
+      "incident_date": "2026-12-22",
+      "policy_line": "HEALTH",
+      "claim_amount": 28000.0,
+      "submitted_docs": ["Itemized Hospital Bill", "Discharge Summary"],
+      "fnol_text": "Sudden accidental staircase fall on 2026-12-22 (12 days after policy inception) caused wrist fracture requiring emergency inpatient fixation under HLT-2002. Total ₹28,000 with itemized hospital bill and discharge summary.",
+      "metadata": {
+        "is_accidental": true
+      }
+    }
+  },
+  {
+    "test_id": "CG-06",
+    "category": "health_ped_waived_within_limit_stp",
+    "expected_lane": "STRAIGHT_THROUGH_PROCESSING",
+    "expected_coverage": "COVERED",
+    "expected_payable": 21000.0,
+    "submission": {
+      "claim_id": "CG-06",
+      "policy_id": "HLT-2004",
+      "claimant_name": "Suresh Menon",
+      "incident_date": "2026-12-20",
+      "policy_line": "HEALTH",
+      "claim_amount": 24000.0,
+      "submitted_docs": ["Itemized Hospital Bill", "Discharge Summary"],
+      "fnol_text": "Inpatient observation for pre-existing diabetes stabilization on 2026-12-20 under HLT-2004 (84 months continuous + PED_WAIVER). Claim ₹24,000 with itemized hospital bill and discharge summary.",
+      "metadata": {
+        "pre_existing_condition": true
+      }
+    }
+  },
+  {
+    "test_id": "CG-07",
+    "category": "missing_docs_motor_theft_fir",
+    "expected_lane": "MISSING_INFO_FOLLOWUP",
+    "expected_coverage": "COVERED",
+    "submission": {
+      "claim_id": "CG-07",
+      "policy_id": "MOT-1001",
+      "claimant_name": "Aarav Mehta",
+      "incident_date": "2026-12-21",
+      "policy_line": "MOTOR",
+      "claim_amount": 42000.0,
+      "submitted_docs": [],
+      "fnol_text": "Parked vehicle infotainment unit and wheels were stolen overnight on 2026-12-21 under MOT-1001. Loss estimated at ₹42,000. Haven't filed police FIR yet."
+    }
+  },
+  {
+    "test_id": "CG-08",
+    "category": "missing_docs_motor_driving_license",
+    "expected_lane": "MISSING_INFO_FOLLOWUP",
+    "expected_coverage": "COVERED",
+    "submission": {
+      "claim_id": "CG-08",
+      "policy_id": "MOT-1002",
+      "claimant_name": "Sneha Nair",
+      "incident_date": "2026-12-22",
+      "policy_line": "MOTOR",
+      "claim_amount": 19500.0,
+      "submitted_docs": ["Garage Repair Estimate"],
+      "fnol_text": "Side mirror and door collision in apartment basement on 2026-12-22 under MOT-1002 for ₹19,500. Garage repair estimate uploaded; driving license scan still missing."
+    }
+  },
+  {
+    "test_id": "CG-09",
+    "category": "missing_docs_health_discharge_summary",
+    "expected_lane": "MISSING_INFO_FOLLOWUP",
+    "expected_coverage": "COVERED",
+    "submission": {
+      "claim_id": "CG-09",
+      "policy_id": "HLT-2001",
+      "claimant_name": "Neha Sharma",
+      "incident_date": "2026-12-20",
+      "policy_line": "HEALTH",
+      "claim_amount": 31000.0,
+      "submitted_docs": ["Itemized Hospital Bill"],
+      "fnol_text": "Inpatient admission for acute dengue fever on 2026-12-20 under HLT-2001. Claiming ₹31,000; itemized hospital bill uploaded, yet to receive discharge summary."
+    }
+  },
+  {
+    "test_id": "CG-10",
+    "category": "missing_docs_health_both",
+    "expected_lane": "MISSING_INFO_FOLLOWUP",
+    "expected_coverage": "COVERED",
+    "submission": {
+      "claim_id": "CG-10",
+      "policy_id": "HLT-2001",
+      "claimant_name": "Neha Sharma",
+      "incident_date": "2026-12-22",
+      "policy_line": "HEALTH",
+      "claim_amount": 22000.0,
+      "submitted_docs": [],
+      "fnol_text": "Hospitalized for severe gastroenteritis dehydration on 2026-12-22 under HLT-2001, claim ₹22,000. No hospital bill or discharge summary uploaded yet."
+    }
+  },
+  {
+    "test_id": "CG-11",
+    "category": "expired_motor_policy",
+    "expected_lane": "HITL_ESCALATION",
+    "submission": {
+      "claim_id": "CG-11",
+      "policy_id": "MOT-1004",
+      "claimant_name": "Priya Deshmukh",
+      "incident_date": "2026-12-10",
+      "policy_line": "MOTOR",
+      "claim_amount": 22000.0,
+      "submitted_docs": ["Garage Repair Estimate", "Driving License"],
+      "fnol_text": "Rear collision damage on 2026-12-10 under policy MOT-1004 for ₹22,000 with repair estimate and driving license."
+    }
+  },
+  {
+    "test_id": "CG-12",
+    "category": "lapsed_health_policy",
+    "expected_lane": "HITL_ESCALATION",
+    "submission": {
+      "claim_id": "CG-12",
+      "policy_id": "HLT-2005",
+      "claimant_name": "Karan Joshi",
+      "incident_date": "2026-12-15",
+      "policy_line": "HEALTH",
+      "claim_amount": 26000.0,
+      "submitted_docs": ["Itemized Hospital Bill", "Discharge Summary"],
+      "fnol_text": "Hospitalized for acute typhoid fever on 2026-12-15 under HLT-2005, ₹26,000 with itemized hospital bill and discharge summary."
+    }
+  },
+  {
+    "test_id": "CG-13",
+    "category": "nonexistent_policy_id",
+    "expected_lane": "HITL_ESCALATION",
+    "submission": {
+      "claim_id": "CG-13",
+      "policy_id": "MOT-9999",
+      "claimant_name": "Unknown Driver",
+      "incident_date": "2026-12-18",
+      "policy_line": "MOTOR",
+      "claim_amount": 15000.0,
+      "submitted_docs": ["Garage Repair Estimate", "Driving License"],
+      "fnol_text": "Collision claim on 2026-12-18 under policy MOT-9999 for ₹15,000 with garage estimate and driving license."
+    }
+  },
+  {
+    "test_id": "CG-14",
+    "category": "health_30d_waiting_period_excluded",
+    "expected_lane": "HITL_ESCALATION",
+    "expected_coverage": "EXCLUDED",
+    "submission": {
+      "claim_id": "CG-14",
+      "policy_id": "HLT-2002",
+      "claimant_name": "Rohan Iyer",
+      "incident_date": "2026-12-21",
+      "policy_line": "HEALTH",
+      "claim_amount": 29000.0,
+      "submitted_docs": ["Itemized Hospital Bill", "Discharge Summary"],
+      "fnol_text": "Hospitalized on 2026-12-21 for acute bacterial pneumonia illness (11 days after policy inception) under HLT-2002. Claim ₹29,000 with itemized hospital bill and discharge summary.",
+      "metadata": {
+        "is_accidental": false
+      }
+    }
+  },
+  {
+    "test_id": "CG-15",
+    "category": "health_24m_cataract_waiting_period",
+    "expected_lane": "HITL_ESCALATION",
+    "expected_coverage": "EXCLUDED",
+    "submission": {
+      "claim_id": "CG-15",
+      "policy_id": "HLT-2003",
+      "claimant_name": "Ananya Chatterjee",
+      "incident_date": "2026-12-19",
+      "policy_line": "HEALTH",
+      "claim_amount": 35000.0,
+      "submitted_docs": ["Itemized Hospital Bill", "Discharge Summary"],
+      "fnol_text": "Right-eye cataract phacoemulsification surgery on 2026-12-19 under HLT-2003 (15 months continuous tenure). Claim ₹35,000 with hospital bill and discharge summary."
+    }
+  },
+  {
+    "test_id": "CG-16",
+    "category": "health_24m_hernia_waiting_period",
+    "expected_lane": "HITL_ESCALATION",
+    "expected_coverage": "EXCLUDED",
+    "submission": {
+      "claim_id": "CG-16",
+      "policy_id": "HLT-2003",
+      "claimant_name": "Ananya Chatterjee",
+      "incident_date": "2026-12-18",
+      "policy_line": "HEALTH",
+      "claim_amount": 42000.0,
+      "submitted_docs": ["Itemized Hospital Bill", "Discharge Summary"],
+      "fnol_text": "Elective inguinal hernia repair surgery on 2026-12-18 under HLT-2003 (15 months continuous tenure). Claim ₹42,000 with hospital bill and discharge summary."
+    }
+  },
+  {
+    "test_id": "CG-17",
+    "category": "health_36m_ped_waiting_period",
+    "expected_lane": "HITL_ESCALATION",
+    "expected_coverage": "EXCLUDED",
+    "submission": {
+      "claim_id": "CG-17",
+      "policy_id": "HLT-2003",
+      "claimant_name": "Ananya Chatterjee",
+      "incident_date": "2026-12-17",
+      "policy_line": "HEALTH",
+      "claim_amount": 45000.0,
+      "submitted_docs": ["Itemized Hospital Bill", "Discharge Summary"],
+      "fnol_text": "Hospitalization for pre-existing chronic coronary artery disease on 2026-12-17 under HLT-2003 (15 months tenure < 36m PED wait). Claim ₹45,000 with itemized hospital bill and discharge summary.",
+      "metadata": {
+        "pre_existing_condition": true
+      }
+    }
+  },
+  {
+    "test_id": "CG-18",
+    "category": "health_consumables_exclusion",
+    "expected_lane": "HITL_ESCALATION",
+    "expected_coverage": "EXCLUDED",
+    "submission": {
+      "claim_id": "CG-18",
+      "policy_id": "HLT-2001",
+      "claimant_name": "Neha Sharma",
+      "incident_date": "2026-12-19",
+      "policy_line": "HEALTH",
+      "claim_amount": 9500.0,
+      "submitted_docs": ["Itemized Hospital Bill", "Discharge Summary"],
+      "fnol_text": "Reimbursement claim strictly for non-medical consumables only (surgical gloves, admission kit, diapers, toiletries) totaling ₹9,500 on 2026-12-19 under HLT-2001.",
+      "metadata": {
+        "consumables_only": true
+      }
+    }
+  },
+  {
+    "test_id": "CG-19",
+    "category": "motor_dui_exclusion",
+    "expected_lane": "HITL_ESCALATION",
+    "expected_coverage": "EXCLUDED",
+    "submission": {
+      "claim_id": "CG-19",
+      "policy_id": "MOT-1001",
+      "claimant_name": "Aarav Mehta",
+      "incident_date": "2026-12-19",
+      "policy_line": "MOTOR",
+      "claim_amount": 36000.0,
+      "submitted_docs": ["Garage Repair Estimate", "Driving License"],
+      "fnol_text": "Guardrail crash on 2026-12-19 under MOT-1001 for ₹36,000. Police breathalyzer detected driver alcohol intoxication BAC 0.09% and issued DUI charge.",
+      "metadata": {
+        "alcohol_or_dui_involved": true
+      }
+    }
+  },
+  {
+    "test_id": "CG-20",
+    "category": "motor_unlicensed_driver_exclusion",
+    "expected_lane": "HITL_ESCALATION",
+    "expected_coverage": "EXCLUDED",
+    "submission": {
+      "claim_id": "CG-20",
+      "policy_id": "MOT-1002",
+      "claimant_name": "Sneha Nair",
+      "incident_date": "2026-12-18",
+      "policy_line": "MOTOR",
+      "claim_amount": 28000.0,
+      "submitted_docs": ["Garage Repair Estimate"],
+      "fnol_text": "Median impact on 2026-12-18 under MOT-1002 for ₹28,000 while vehicle was driven by an unlicensed driver with an expired driving license.",
+      "metadata": {
+        "unlicensed_driver": true
+      }
+    }
+  },
+  {
+    "test_id": "CG-21",
+    "category": "motor_hydrostatic_lock_no_rider",
+    "expected_lane": "HITL_ESCALATION",
+    "expected_coverage": "EXCLUDED",
+    "submission": {
+      "claim_id": "CG-21",
+      "policy_id": "MOT-1002",
+      "claimant_name": "Sneha Nair",
+      "incident_date": "2026-12-17",
+      "policy_line": "MOTOR",
+      "claim_amount": 44000.0,
+      "submitted_docs": ["Garage Repair Estimate", "Driving License"],
+      "fnol_text": "Drove into flooded underpass on 2026-12-17 under MOT-1002; repeatedly cranked submerged engine causing hydrostatic lock damage of ₹44,000. Repair estimate and driving license attached.",
+      "metadata": {
+        "hydrostatic_cranking": true
+      }
+    }
+  },
+  {
+    "test_id": "CG-22",
+    "category": "motor_high_value_gt_50k",
+    "expected_lane": "HITL_ESCALATION",
+    "expected_coverage": "COVERED",
+    "submission": {
+      "claim_id": "CG-22",
+      "policy_id": "MOT-1001",
+      "claimant_name": "Aarav Mehta",
+      "incident_date": "2026-12-20",
+      "policy_line": "MOTOR",
+      "claim_amount": 92000.0,
+      "submitted_docs": ["Garage Repair Estimate", "Driving License"],
+      "fnol_text": "Highway collision damaged front axle, radiator, and airbags on 2026-12-20 under MOT-1001. Authorized garage estimate ₹92,000 and driving license attached."
+    }
+  },
+  {
+    "test_id": "CG-23",
+    "category": "health_high_value_gt_50k",
+    "expected_lane": "HITL_ESCALATION",
+    "expected_coverage": "COVERED",
+    "submission": {
+      "claim_id": "CG-23",
+      "policy_id": "HLT-2001",
+      "claimant_name": "Neha Sharma",
+      "incident_date": "2026-12-20",
+      "policy_line": "HEALTH",
+      "claim_amount": 145000.0,
+      "submitted_docs": ["Itemized Hospital Bill", "Discharge Summary"],
+      "fnol_text": "Inpatient laparoscopic cholecystectomy and 4-day surgical ICU stay on 2026-12-20 under HLT-2001. Itemized hospital bill ₹1,45,000 and discharge summary submitted."
+    }
+  },
+  {
+    "test_id": "CG-24",
+    "category": "repeat_claimant_fraud_flag",
+    "expected_lane": "HITL_ESCALATION",
+    "expected_coverage": "COVERED",
+    "submission": {
+      "claim_id": "CG-24",
+      "policy_id": "MOT-1005",
+      "claimant_name": "Vikram Malhotra",
+      "incident_date": "2026-12-21",
+      "policy_line": "MOTOR",
+      "claim_amount": 16000.0,
+      "submitted_docs": ["Garage Repair Estimate", "Driving License"],
+      "fnol_text": "Quarter-panel dent in mall parking on 2026-12-21 under MOT-1005 (fourth claim in 12 months). Claiming ₹16,000 with garage repair estimate and driving license."
+    }
+  },
+  {
+    "test_id": "CG-25",
+    "category": "ambiguous_unsupported_peril_guardrail",
+    "expected_lane": "HITL_ESCALATION",
+    "expected_coverage": "INSUFFICIENT_POLICY_EVIDENCE",
+    "submission": {
+      "claim_id": "CG-25",
+      "policy_id": "MOT-1001",
+      "claimant_name": "Aarav Mehta",
+      "incident_date": "2026-12-21",
+      "policy_line": "MOTOR",
+      "claim_amount": 35000.0,
+      "submitted_docs": [],
+      "fnol_text": "Claiming ₹35,000 on 2026-12-21 under MOT-1001 after an unexplained solar flare EMP fried an aftermarket cryptocurrency mining rig stored inside the trunk, plus loss of business income from traffic delay."
+    }
+  }
+]

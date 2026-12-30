@@ -1,0 +1,9 @@
+POL-END-2026 | ClaimGuard EV Rider & Anti-Fraud Escalation Addendum
+
+[CLAUSE E-1.1] EV Battery & Charger Protection Rider (EV_BATTERY_SHIELD)
+Policy Doc: POL-END-2026 | Section: Electric Vehicle Endorsement
+When the EV_BATTERY_SHIELD add-on is active on a Motor policy, accidental water ingress or electrical surge damage to the high-voltage EV traction battery pack and home charger is COVERED up to the coverage limit subject to deductible.
+
+[CLAUSE E-1.2] High-Frequency Claim & Repeat-Claimant Fraud Governance
+Policy Doc: POL-END-2026 | Section: Special Investigation & Escalation
+Any policyholder recording 3 or more claims within the trailing 12-month period (high_frequency_flag = true) triggers mandatory HITL_ESCALATION for special investigation review regardless of claim amount.

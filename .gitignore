@@ -1,0 +1,29 @@
+# Environments & secrets
+.env
+.env.local
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Vector stores & local databases
+chroma_db/
+data/chroma_db/
+data/claimguard.db
+data/*.db*
+eval/results/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
